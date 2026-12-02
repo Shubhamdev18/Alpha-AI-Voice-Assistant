@@ -1,6 +1,6 @@
-# Alpha AI Voice Assistant 🤖
+# NOVA AI Voice Assistant 🤖
 
-Alpha is a Python-based voice assistant designed to interact with users through voice commands and provide AI-powered responses.
+NOVA is a Python-based voice assistant designed to interact with users through voice commands and provide AI-powered responses.
 
 ### Features
 - 🎤 Voice recognition using SpeechRecognition.
